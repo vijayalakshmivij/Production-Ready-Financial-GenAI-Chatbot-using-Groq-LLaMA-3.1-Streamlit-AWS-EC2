@@ -1,0 +1,191 @@
+2026-02-22 13:27:01,038 - INFO - User Question: How should I start investing with 10,000 rupees?
+2026-02-22 13:27:02,246 - ERROR - Gemini API Error: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2026-02-22 13:27:02,246 - INFO - Bot Response: \u26a0\ufe0f Sorry, something went wrong while generating the response.
+2026-02-22 15:14:08,500 - INFO - User Question: How should I start investing with 10,000 rupees?
+2026-02-22 15:14:09,055 - ERROR - Gemini API Error: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-22 15:14:09,056 - INFO - Bot Response: \u26a0\ufe0f Sorry, something went wrong while generating the response.
+2026-02-22 15:14:29,027 - INFO - User Question: How should I start investing with 10,000 rupees?
+2026-02-22 15:14:29,198 - ERROR - Gemini API Error: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-22 15:14:29,198 - INFO - Bot Response: \u26a0\ufe0f Sorry, something went wrong while generating the response.
+2026-02-22 15:16:13,316 - INFO - User Question: How should I start investing with 10,000 rupees?
+2026-02-22 15:16:13,826 - ERROR - Gemini API Error: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-22 15:16:13,827 - INFO - Bot Response: \u26a0\ufe0f Sorry, something went wrong while generating the response.
+2026-02-22 15:27:36,797 - ERROR - Initialization Error: Missing key inputs argument! To use the Google AI API, provide (`api_key`) arguments. To use the Google Cloud API, provide (`vertexai`, `project` & `location`) arguments.
+2026-02-22 15:32:09,570 - INFO - User Question: How should I start investing with 10,000 rupees?
+2026-02-22 15:32:09,570 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-22 15:32:09,936 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-22 15:32:09,936 - ERROR - Gemini API Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-02-22 15:32:09,936 - INFO - Bot Response: \u26a0\ufe0f Sorry, something went wrong while generating the response.
+2026-02-22 15:41:22,200 - INFO - User Question: How should I start investing with 10,000 rupees?
+2026-02-22 15:41:22,204 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-22 15:41:31,453 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-22 15:41:31,455 - INFO - Bot Response: Error: ClientError("404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}")
+2026-02-22 15:46:59,060 - INFO - User Question: How should I start investing with 10,000 rupees?
+2026-02-22 15:46:59,060 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-22 15:46:59,322 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent "HTTP/1.1 404 Not Found"
+2026-02-22 15:46:59,331 - INFO - Bot Response: Error: ClientError("404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}")
+2026-02-22 15:49:28,549 - INFO - User Question: How should I start investing with 10,000 rupees?
+2026-02-22 15:49:28,554 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-22 15:49:29,273 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent "HTTP/1.1 404 Not Found"
+2026-02-22 15:49:29,276 - INFO - Bot Response: Error: ClientError("404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}")
+2026-02-22 15:50:45,495 - INFO - User Question: How should I start investing with 10,000 rupees?
+2026-02-22 15:50:45,497 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-22 15:50:45,724 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-1.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-22 15:50:45,724 - INFO - Bot Response: Error: ClientError("404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}")
+2026-02-22 15:52:00,621 - INFO - User Question: How should I start investing with 10,000 rupees?
+2026-02-22 15:52:00,621 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-22 15:52:11,240 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-1.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-22 15:52:11,242 - INFO - Bot Response: Error: ClientError("404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}")
+2026-02-22 15:55:31,979 - INFO - User Question: How should I start investing with 10,000 rupees?
+2026-02-22 15:55:31,984 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-22 15:55:32,817 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-02-22 15:55:32,823 - INFO - Bot Response: Error: ClientError("429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\\nPlease retry in 27.278407495s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '27s'}]}}")
+2026-02-22 16:07:58,850 - INFO - User Question: How should I start investing with 10,000 rupees?
+2026-02-22 16:07:58,857 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-22 16:07:59,217 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-02-22 16:07:59,220 - INFO - Bot Response: Error: ClientError("429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\\nPlease retry in 845.741177ms.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '0s'}]}}")
+2026-02-22 16:12:59,940 - INFO - User Question: How should I start investing with 10,000 rupees?
+2026-02-22 16:12:59,940 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-22 16:13:01,176 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-02-22 16:13:01,184 - INFO - Bot Response: Error: ClientError("429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\\nPlease retry in 58.887130832s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '58s'}]}}")
+2026-02-23 12:33:39,915 - INFO - User Question: How should I start investing with 10,000 rupees?
+2026-02-23 12:33:39,921 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-23 12:33:40,164 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-02-23 12:33:40,174 - INFO - Bot Response: Error: ClientError("429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\\nPlease retry in 20.305686252s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '20s'}]}}")
+2026-02-23 21:53:02,010 - INFO - User Question: How should I start investing with 10,000 rupees?
+2026-02-23 21:53:02,022 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-23 21:53:03,242 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-02-23 21:53:03,250 - INFO - Bot Response: Error: ClientError("429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\\nPlease retry in 56.945166722s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.0-flash', 'location': 'global'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemini-2.0-flash', 'location': 'global'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '56s'}]}}")
+2026-02-24 13:40:01,580 - INFO - User Question: How should I start investing with 10,000 rupees?
+2026-02-24 13:40:01,908 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-02-24 13:40:01,908 - ERROR - Groq API Error: Error code: 400 - {'error': {'message': 'The model `llama3-70b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2026-02-24 13:40:01,908 - INFO - Bot Response: \u26a0\ufe0f Sorry, something went wrong while generating the response.
+2026-02-24 13:46:55,636 - INFO - User Question: How should I start investing with 10,000 rupees?
+2026-02-24 13:46:57,079 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-24 13:46:57,153 - INFO - Bot Response: **Investing with 10,000 Rupees: A Step-by-Step Guide**
+
+**Explanation:**
+Investing with a small amount like 10,000 rupees requires a thoughtful approach to achieve long-term financial goals. It's essential to understand that investing in the stock market involves risk, and it's crucial to set clear financial objectives before starting. We'll break down the process into manageable steps to help you get started.
+
+**Practical Steps:**
+
+1. **Set your financial goals**: Define what you want to achieve through investing, whether it's saving for a short-term goal or building wealth over the long term.
+2. **Understand your risk tolerance**: Assess your comfort level with market volatility and adjust your investment strategy accordingly.
+3. **Choose a suitable investment option**: Consider investing in a diversified portfolio, such as a mutual fund, exchange-traded fund (ETF), or a unit-linked insurance plan (ULIP).
+4. **Select a reliable investment platform**: Look for a reputable online brokerage firm or a platform that offers low fees and user-friendly interfaces.
+5. **Diversify your portfolio**: Spread your investment across asset classes, such as equity, debt, and alternative investments, to minimize risk.
+6. **Start with a systematic investment plan (SIP)**: Invest a fixed amount of money at regular intervals to reduce the impact of market fluctuations.
+7. **Monitor and adjust**: Regularly review your portfolio and rebalance it as needed to ensure it remains aligned with your investment objectives.
+
+**Risk Level:** Medium
+
+**Disclaimer:**
+
+Investing in the stock market involves inherent risks, and there are no guarantees of returns. It's essential to do your research, set clear financial goals, and consider your risk tolerance before investing. This guidance is meant to provide general information and should not be considered as personalized investment advice. Always consult with a financial advisor or a registered investment advisor to get tailored advice.
+
+Before investing, please ensure that you:
+
+* Understand the investment product and its associated risks
+* Have a thorough knowledge of the investment platform and its fees
+* Set realistic expectations and a clear investment horizon
+* Consider consulting a financial advisor to get personalized guidance
+
+Remember, investing is a long-term game. With patience, discipline, and a well-thought-out strategy, you can make the most of your 10,000 rupees investment.
+2026-02-24 14:13:15,992 - INFO - LLMClient initialized with model: llama-3.1-8b-instant
+2026-02-24 14:13:41,816 - INFO - LLMClient initialized with model: llama-3.1-8b-instant
+2026-02-24 14:13:41,817 - INFO - User Question: How should I start investing with 10,000 rupees?
+2026-02-24 14:13:41,817 - INFO - Sending request to Groq API...
+2026-02-24 14:13:41,817 - INFO - Prompt preview: 
+
+You are a professional AI Financial Advisor.
+
+Guidelines:
+1. Provide educational financial guidance only.
+2. Do not give guaranteed returns or illegal advice.
+3. Always mention risk considerations.
+
+2026-02-24 14:13:43,781 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-24 14:13:43,814 - INFO - Response received successfully.
+2026-02-24 14:13:43,817 - INFO - Bot Response: **Investing with 10,000 Rupees: A Beginner's Guide**
+
+**1. Overview**
+
+Congratulations on taking the first step towards investing! With 10,000 rupees, you're starting small, but it's a great beginning. Investing early helps you build wealth over time, and with a disciplined approach, you can make the most of your money. As a beginner, it's essential to understand that investing involves risk, and it's crucial to be aware of the potential risks and rewards.
+
+**2. Suggested Strategy**
+
+For a beginner with 10,000 rupees, a good strategy is to start with a diversified portfolio. Here's a simple approach:
+
+- Allocate 40% of your investment (4,000 rupees) to a low-risk investment like a Fixed Deposit (FD) or a Short-Term Debt Fund.
+- Allocate 30% (3,000 rupees) to a mid-risk investment like a Mutual Fund or an Exchange-Traded Fund (ETF).
+- Allocate 30% (3,000 rupees) to a slightly higher-risk investment like a Stocks or an Equity Mutual Fund.
+
+**3. Risk Considerations**
+
+- **Risk of Capital Loss**: When you invest in the stock market, there's a risk of losing some or all of your capital.
+- **Liquidity Risk**: Some investments, like FDs, may have lock-in periods or penalties for early withdrawals.
+- **Inflation Risk**: Inflation can erode the purchasing power of your investments over time.
+
+**4. Practical Next Steps**
+
+1. **Open a Demat Account**: You'll need a Demat account to invest in the stock market. You can open an account with a reputable broker like Zerodha, Angel Broking, or HDFC Securities.
+2. **Choose Your Investments**: Based on your strategy, select the investments you want to make. You can start with a mix of FD, Mutual Funds, and Stocks.
+3. **Set Up a SIP**: A Systematic Investment Plan (SIP) allows you to invest a fixed amount regularly. This helps you invest small amounts regularly and reduces the impact of volatility.
+4. **Monitor and Adjust**: Regularly review your portfolio and rebalance it as needed to ensure it remains aligned with your investment goals and risk tolerance.
+
+Remember, investing is a long-term game. Avoid making impulsive decisions based on short-term market fluctuations. With patience, discipline, and a well-diversified portfolio, you can achieve your financial goals.
+2026-02-24 14:40:04,273 - INFO - LLMClient initialized with model: llama-3.1-8b-instant
+2026-02-24 14:40:17,048 - INFO - LLMClient initialized with model: llama-3.1-8b-instant
+2026-02-24 14:40:17,048 - INFO - User Question: How should I start investing with 10,000 rupees?
+2026-02-24 14:40:17,052 - INFO - ===== NEW API CALL =====
+2026-02-24 14:40:17,052 - INFO - Model: llama-3.1-8b-instant
+2026-02-24 14:40:17,052 - INFO - Prompt Length: 537 characters
+2026-02-24 14:40:18,589 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-24 14:40:18,620 - INFO - Response received successfully.
+2026-02-24 14:40:18,620 - INFO - Bot Response: **Investing with 10,000 Rupees: A Beginner's Guide**
+
+**1. Overview**
+
+Congratulations on taking the first step towards investing your money! With 10,000 rupees, you're starting small but taking control of your financial future. Investing early, even with a modest amount, can help you grow your wealth over time. As a beginner, it's essential to understand the basics and make informed decisions.
+
+**2. Suggested Strategy**
+
+For a start, consider a combination of low-risk investments and a long-term approach. Here's a suggested strategy:
+
+- **Emergency Fund**: Allocate 20-30% (2,000-3,000 rupees) to a liquid, low-risk savings account, like a Fixed Deposit (FD) or a Liquid Fund. This fund will cover 3-6 months of living expenses, providing a cushion against unexpected costs.
+- **Equity Investments**: Invest 30-40% (3,000-4,000 rupees) in a mix of stocks or equity mutual funds. This will help you grow your wealth over the long term, but be aware that equity investments carry more risk.
+- **Debt Investments**: Allocate 20-30% (2,000-3,000 rupees) to debt instruments like Corporate Bonds or Short-Term Debt Funds. These investments offer relatively lower returns but are generally less volatile.
+
+**3. Risk Considerations**
+
+Investing always involves some level of risk. Be aware of the following:
+
+- **Equity Market Volatility**: Stock markets can be unpredictable, and prices may fluctuate rapidly.
+- **Interest Rate Changes**: Changes in interest rates can affect the returns on your debt investments.
+- **Inflation**: Inflation can erode the purchasing power of your investments over time.
+
+To mitigate these risks, consider:
+
+- Diversifying your portfolio across different asset classes.
+- Investing for the long term, rather than short-term gains.
+- Monitoring and adjusting your portfolio periodically.
+
+**4. Practical Next Steps**
+
+To start investing with 10,000 rupees:
+
+1. **Open a Demat Account**: Create a Demat account with a reputable brokerage firm or a bank.
+2. **Choose Your Investments**: Select the investments that fit your suggested strategy, considering your risk tolerance and financial goals.
+3. **Set a Timeframe**: Decide on a long-term investment horizon (e.g., 5-10 years) to ride out market fluctuations.
+4. **Start Small**: Begin with a small allocation and gradually increase your investments as you become more comfortable.
+5. **Monitor and Adjust**: Regularly review your portfolio and rebalance it to maintain your desired asset allocation.
+
+Remember, investing is a journey. Start with a solid foundation, and over time, you'll be on your way to building a robust financial future.
